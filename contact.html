@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact | Real Madrid</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">RM</span>
+      <span>REAL <strong>MADRID</strong><small>FAN PAGE</small></span>
+    </a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="history.html">Our history</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero contact-hero">
+      <div class="page-width">
+        <p class="eyebrow">LET'S TALK FOOTBALL</p>
+        <h1>Every fan has<br><em>a story to tell.</em></h1>
+
+        <p>
+          Got a favourite memory, a suggestion, or just want to talk
+          about the beautiful game? Send a message.
+        </p>
+      </div>
+    </section>
+
+    <section class="page-width contact-layout section-space">
+      <div class="contact-copy">
+        <p class="eyebrow">SAY HOLA</p>
+        <h2>We'd love to<br>hear from <em>you.</em></h2>
+
+        <p>
+          This little website was made to celebrate the club and the
+          people who support it. Your thoughts, corrections and ideas
+          are welcome.
+        </p>
+
+        <div class="contact-detail">
+          <span class="detail-icon">✉</span>
+          <div>
+            <strong>Email</strong>
+            <p>hello@realmadridfanpage.example</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <span class="detail-icon">⌖</span>
+          <div>
+            <strong>Based on</strong>
+            <p>A fan's desk, somewhere in the world.</p>
+          </div>
+        </div>
+
+        <p class="small-note">
+          The email above is a sample address for this class project.
+          Replace it with your own if you want to publish the site.
+        </p>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <h3>Send a message</h3>
+        <p class="form-intro">Fill this out and tell us what's on your mind.</p>
+
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name"
+               placeholder="How should we call you?" required>
+
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email"
+               placeholder="you@example.com" required>
+
+        <label for="topic">What's this about?</label>
+        <select id="topic" name="topic">
+          <option value="general">Just saying hello</option>
+          <option value="history">A history question</option>
+          <option value="feedback">Website feedback</option>
+          <option value="other">Something else</option>
+        </select>
+
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="5"
+                  placeholder="Write your message here..." required></textarea>
+
+        <button class="btn btn-gold submit-btn" type="submit">
+          Send message →
+        </button>
+
+        <p class="form-help">
+          Demo form: it needs a form service or server connection
+          before it can deliver messages.
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-inner">
+      <a class="brand footer-brand" href="index.html">
+        <span class="brand-mark">RM</span>
+        <span>REAL <strong>MADRID</strong><small>FAN PAGE</small></span>
+      </a>
+
+      <p>Independent fan-made educational project. Not affiliated with the club.</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="history.html">History</a>
+      </div>
+
+      <small>© 2026 Real Madrid Fan Page</small>
+    </div>
+  </footer>
+</body>
+</html>
